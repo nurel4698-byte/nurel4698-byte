@@ -86,13 +86,6 @@ Python-проект для работы с камерой и изучения к
 
 ---
 
-## 📊 Статистика GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nurel4698-byte&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nurel4698-byte&layout=compact&theme=default&hide_border=true)
-
----
 
 ## 📫 Контакты:
 
